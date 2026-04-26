@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Global resets & base ───────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: #0b0b0f;
+  color: #d4a5b5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ── Custom scrollbar ───────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0b0f;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(123, 30, 58, 0.5);
+  border-radius: 99px;
+}
+
+/* ── Selection ──────────────────────────────────────────────── */
+::selection {
+  background: rgba(123, 30, 58, 0.35);
+  color: #d4a5b5;
+}
+
+/* ── Button focus reset (handled inline) ───────────────────── */
+button:focus {
+  outline: none;
+}
+
+/* ── Textarea font inherit ──────────────────────────────────── */
+textarea {
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+/* ── Autofill override ──────────────────────────────────────── */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 30px #111114 inset !important;
+  -webkit-text-fill-color: #d4a5b5 !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
